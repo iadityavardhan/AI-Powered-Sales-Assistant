@@ -54,3 +54,4 @@ Requirements:
     button.disabled = false;
   }
 }
+$('generate').addEventListener('click', generateDraft);
