@@ -50,3 +50,36 @@ $('copy').addEventListener('click', async () => {
     $('status').textContent = 'Select and copy the draft manually.';
   }
 });
+
+// Cloudflare backend connection
+const BACKEND_URL =
+  "https://sales-rfq-ai-backend.iadityavardhan.workers.dev";
+
+async function checkBackendConnection() {
+  const status = document.getElementById("status");
+
+  try {
+    const response = await fetch(`${BACKEND_URL}/api/health`);
+
+    if (!response.ok) {
+      throw new Error("Backend unavailable");
+    }
+
+    const result = await response.json();
+
+    if (result.success && result.status === "healthy") {
+      status.textContent =
+        "Backend connected. AI integration is ready for setup.";
+      console.log("Sales & RFQ backend connected:", result);
+    } else {
+      throw new Error("Unexpected backend response");
+    }
+  } catch (error) {
+    status.textContent =
+      "Backend connection unavailable. Existing email generator is still available.";
+    console.error("Backend connection error:", error);
+  }
+}
+
+checkBackendConnection();
+
