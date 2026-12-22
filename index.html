@@ -3,17 +3,16 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>AI Sales & RFQ Assistant</title>
+  <title>Sales & RFQ Assistant</title>
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
   <main class="shell">
     <header>
-      <p class="eyebrow">OPEN-SOURCE STARTER PROJECT</p>
+      <p class="eyebrow">OPEN-SOURCE SALES TOOLKIT</p>
       <h1>Sales & RFQ Assistant</h1>
-      <p class="intro">A lightweight toolkit for drafting clear customer communications in B2B sales and electronic-component procurement.</p>
+      <p class="intro">Create clear, editable customer emails for B2B sales and electronic-component procurement.</p>
     </header>
-
     <section class="panel">
       <h2>Email draft helper</h2>
       <label for="scenario">Choose a situation</label>
@@ -22,26 +21,28 @@
         <option value="price">Supplier price increase</option>
         <option value="tariff">Additional tariff or charge</option>
         <option value="availability">Part availability update</option>
-        <option value="marketing">Short semiconductor marketing email</option>
+        <option value="shipping">Shipment update</option>
+        <option value="cancel">Order cancellation</option>
+        <option value="negotiate">Price negotiation</option>
+        <option value="marketing">Semiconductor marketing email</option>
       </select>
       <div class="grid">
         <div><label for="customer">Customer name</label><input id="customer" placeholder="e.g. Alex"></div>
         <div><label for="part">Part number (optional)</label><input id="part" placeholder="e.g. SN65HVD230DR"></div>
       </div>
       <label for="details">Details to include</label>
-      <textarea id="details" rows="4" placeholder="Add price, quantity, lead time, revised quote details, or next steps..."></textarea>
+      <textarea id="details" rows="4" placeholder="Example: 200 @0.25, lead time 2 weeks, price valid for 7 days..."></textarea>
+      <p class="hint">Tip: You can enter details in plain language or use quantity @ unit price, such as 200 @0.25.</p>
       <div class="actions">
         <button id="generate">Generate draft</button>
         <button class="secondary" id="clear">Clear</button>
       </div>
-      <label for="output">Your draft</label>
-      <textarea id="output" rows="9" placeholder="Your email draft will appear here..."></textarea>
-      <button class="secondary" id="copy">Copy draft</button>
+      <label for="output">Your draft (editable)</label>
+      <textarea id="output" rows="12" placeholder="Your email draft will appear here..."></textarea>
+      <div class="actions"><button class="secondary" id="copy">Copy draft</button></div>
       <p id="status" role="status" aria-live="polite"></p>
     </section>
-    <footer>
-      <p>Built as a starter open-source project. Drafts are generated in your browser; no customer data is uploaded.</p>
-    </footer>
+    <footer><p>This version uses local templates and simple text formatting rules. It does not call an AI service or upload customer data.</p></footer>
   </main>
   <script src="app.js"></script>
 </body>

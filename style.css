@@ -17,6 +17,7 @@ input:focus, select:focus, textarea:focus { outline: 3px solid #dbeafe; border-c
 button { border: 0; border-radius: 9px; padding: 11px 17px; background: #245fba; color: white; font: inherit; font-weight: 650; cursor: pointer; }
 button:hover { filter: brightness(.94); }
 button.secondary { background: #e9eff7; color: #24364b; }
+.hint { color: #66758a; font-size: .85rem; margin: 8px 0 0; }
 #status { min-height: 1.2em; color: #276749; font-size: .9rem; }
 footer { color: #66758a; font-size: .85rem; margin: 18px 4px; }
 @media (max-width: 600px) { .shell { margin: 24px auto; } .grid { grid-template-columns: 1fr; gap: 0; } .actions { flex-wrap: wrap; } }

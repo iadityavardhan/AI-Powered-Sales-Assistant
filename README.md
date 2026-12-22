@@ -1,41 +1,27 @@
 # Sales & RFQ Assistant
 
-A beginner-friendly, browser-based toolkit for drafting common B2B sales and electronic-component procurement emails.
-
-## Why this project exists
-
-Sales and procurement teams often repeat similar customer communications: quotation follow-ups, supplier price updates, tariff notices, availability updates, and short component marketing emails. This project provides editable starting drafts to reduce repetitive writing.
+An open-source, browser-based toolkit for drafting common B2B sales and electronic-component procurement emails.
 
 ## Current features
-
-- Five email drafting scenarios
-- Optional customer name and part number fields
-- Free-form details field
+- Eight editable email templates
+- Customer and part-number fields
+- Plain-language details field
+- Converts common shorthand such as `200 @0.25` into readable quantity and unit-price wording
 - Copy-to-clipboard support
-- Responsive layout for desktop and mobile
-- Runs locally in the browser; no account or API key required
+- Responsive layout
+- Runs locally in the browser; no API key or server required
 
 ## Run locally
+Download or clone the repository and open `index.html` in a modern browser. Keep `index.html`, `style.css`, and `app.js` in the same folder.
 
-1. Download or clone this repository.
-2. Open `index.html` in a modern web browser.
-3. Choose a scenario, enter details, and select **Generate draft**.
-
-## Privacy
-
-The current version does not send form content to a server. All draft generation happens in the browser. Do not enter confidential customer, supplier, pricing, or personal information into public demos.
+## Privacy and limitations
+Drafts are generated using local templates and simple text-formatting rules. This version does not use an AI model and does not upload form content to a server. Review all quantities, prices, lead times, and other commercial details before sending.
 
 ## Roadmap
-
-- Add editable templates
-- Add CSV-based RFQ/BOM input
-- Add optional AI-assisted drafting through a user-configured API
-- Add tests and accessibility improvements
-
-## Project status
-
-Early-stage starter project. Contributions, bug reports, and suggestions are welcome.
+- Optional AI-assisted drafting through a securely configured backend
+- CSV-based RFQ/BOM input
+- Saved draft history (with clear privacy controls)
+- Automated tests and accessibility improvements
 
 ## License
-
-MIT. See `LICENSE`.
+MIT
