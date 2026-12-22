@@ -4,7 +4,11 @@ const $ = (id) => document.getElementById(id);
 function cleanDetails(value) {
   return value.trim().replace(/\s+/g, " ");
 }
+const $ = (id) => document.getElementById(id);
 
+function cleanDetails(value) {
+  return value.trim().replace(/\s+/g, " ");
+}
 async function generateDraft() {
   const button = $("generate");
   const status = $("status");
